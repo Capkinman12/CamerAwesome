@@ -18,8 +18,8 @@ jobs:
         working-directory: example
         run: |
           flutter pub get
-          flutter build apk --release
+          flutter build apk --debug
       - uses: actions/upload-artifact@v4
         with:
           name: camerawesome-apk
-          path: example/build/app/outputs/flutter-apk/app-release.apk
+          path: example/build/app/outputs/flutter-apk/app-debug.apk
